@@ -1,102 +1,152 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My Portfolio</title>
-    <link rel="stylesheet" href="style.css">
-</head>
-
-<body>
-
-    <header>
-        <div class="container">
-            <h1>YOUR NAME</h1>
-            <p>Welcome to my personal portfolio website!</p>
+<header>
+  <nav aria-label="Main">
+    <a class="brand" href="#top">adamharithah.</a>
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#events">Events</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+<main id="top">
+  <section class="stage" id="about" aria-labelledby="about-title">
+    <div class="about-grid">
+      <div class="about-text">
+        <h1 id="about-title" aria-label="Adam Harith"><span aria-hidden="true"><span class="w">
+          <span class="l" style="--i: 0">A</span>
+          <span class="l" style="--i: 1">d</span>
+          <span class="l" style="--i: 2">a</span>
+          <span class="l" style="--i: 3">m</span>
+        </span> <span class="w">
+          <span class="l" style="--i: 4">H</span>
+          <span class="l" style="--i: 5">a</span>
+          <span class="l" style="--i: 6">r</span>
+          <span class="l" style="--i: 7">i</span>
+          <span class="l" style="--i: 8">t</span>
+          <span class="l" style="--i: 9">h</span>
+        </span></span></h1>
+        <p class="role fx-nrt0krjo">· DATA ENGINEERING STUDENT ·</p>
+        <p>
+          A data engineering student fascinated by how raw data gets organised, cleaned, and turned into something useful. I'm currently focused on mastering core programming and database fundamentals while building a strong foundation on how modern data systems work.
+        </p>
+        <div class="pipeline" aria-hidden="true">
+          <span class="node">Extract</span>
+          <span class="pipe"></span>
+          <span class="node">Transform</span>
+          <span class="pipe"></span>
+          <span class="node">Load</span>
         </div>
-    </header>
-
-    <main class="container">
-
-        <!-- About Me -->
-        <section class="about">
-            <h2>About Me</h2>
-            <p>
-                Hello! My name is YOUR NAME.
-                I am a student studying YOUR COURSE.
-                I am interested in technology, programming
-                and learning new skills.
-            </p>
-        </section>
-
-        <!-- Education -->
-        <section class="education">
-            <h2>Education</h2>
-
-            <div class="education-card">
-                <h3>Institution Name</h3>
-                <p>Course: Your Course</p>
-                <p>Year: 20XX - Present</p>
-            </div>
-
-            <div class="education-card">
-                <h3>Previous Institution</h3>
-                <p>Qualification: Your Qualification</p>
-                <p>Year: 20XX - 20XX</p>
-            </div>
-        </section>
-
-        <!-- Skills -->
-        <section class="skills">
-            <h2>My Skills</h2>
-
-            <ul>
-                <li>HTML</li>
-                <li>CSS</li>
-                <li>Programming</li>
-                <li>Communication</li>
-                <li>Problem Solving</li>
-            </ul>
-        </section>
-
-        <!-- Projects -->
-        <section class="projects">
-            <h2>My Projects</h2>
-
-            <div class="project-grid">
-
-                <div class="project-card">
-                    <h3>Project 1</h3>
-                    <p>Description of your first project goes here.</p>
-                </div>
-
-                <div class="project-card">
-                    <h3>Project 2</h3>
-                    <p>Description of your second project goes here.</p>
-                </div>
-
-                <div class="project-card">
-                    <h3>Project 3</h3>
-                    <p>Description of your third project goes here.</p>
-                </div>
-
-            </div>
-        </section>
-
-        <!-- Contact -->
-        <section class="contact">
-            <h2>Contact Me</h2>
-            <p>Email: your-email@example.com</p>
-            <p>Location: Your Location</p>
-        </section>
-
-    </main>
-
-    <footer>
-        <div class="container">
-            <p>&copy; 2026 YOUR NAME. Built with GitHub Pages.</p>
+        <ul class="facts">
+          <li>Building my foundation in coding, problem-solving, and databases</li>
+          <li>Studying the core principles of data architecture</li>
+          <li>Eager to connect, learn from peers, and collaborate on beginner projects</li>
+        </ul>
+      </div>
+      <div class="photo">
+        <div class="ph" role="img" aria-label="Photo placeholder">Your photo</div>
+      </div>
+    </div>
+  </section>
+  <section class="stage" id="education" aria-labelledby="education-title">
+    <h2 id="education-title">Education</h2>
+    <div class="entry">
+      <h3>Bachelor of Computer Science ( Data Engineering )</h3>
+      <p class="when">Universiti Teknologi Malaysia · 2026 - Current</p>
+      <p>Focus on core foundations in data engineering, data structures, and database systems.</p>
+    </div>
+    <div class="entry">
+      <h3>Foundation in Engineering</h3>
+      <p class="when">Universiti Teknologi MARA · 2025 - 2026</p>
+      <p>Completed foundation with strong analytical and problem-solving fundamentals.</p>
+    </div>
+    <div class="entry">
+      <h3>Sijil Pelajaran Malaysia ( SPM )</h3>
+      <p class="when">Sekolah Sultan Alam Shah · 2020 - 2024</p>
+      <p>Graduated from Pure Science stream with active involvement in co-curricular activities.</p>
+    </div>
+  </section>
+  <section class="stage" id="projects" aria-labelledby="projects-title">
+    <h2 id="projects-title">Projects</h2>
+    <div class="cards">
+      <a class="card" href="#">
+        <div class="thumb">
+          <div class="ph" role="img" aria-label="Project image placeholder">Add image</div>
         </div>
-    </footer>
-
-</body>
-</html>
+        <div class="card-body">
+          <h3>Case Study: Uber</h3>
+          <p>description.</p>
+          <span class="meta">tools used</span>
+        </div>
+      </a>
+      <a class="card" href="#">
+        <div class="thumb">
+          <div class="ph" role="img" aria-label="Project image placeholder">Add image</div>
+        </div>
+        <div class="card-body">
+          <h3>project name</h3>
+          <p>description.</p>
+          <span class="meta">tools used</span>
+        </div>
+      </a>
+      <a class="card" href="#">
+        <div class="thumb">
+          <div class="ph" role="img" aria-label="Project image placeholder">Add image</div>
+        </div>
+        <div class="card-body">
+          <h3>project name</h3>
+          <p>description.</p>
+          <span class="meta">tools used</span>
+        </div>
+      </a>
+    </div>
+  </section>
+  <section class="stage" id="events" aria-labelledby="events-title">
+    <h2 id="events-title">Events</h2>
+    <div class="cards">
+      <a class="card" href="#">
+        <div class="thumb">
+          <div class="ph" role="img" aria-label="Event image placeholder">Add image</div>
+        </div>
+        <div class="card-body">
+          <h3>Industrial Talk: Creative Thinking</h3>
+          <p>Provided students with insights regarding industry demands and needs.</p>
+          <span class="meta">November 2026, Attendee</span>
+        </div>
+      </a>
+      <a class="card" href="#">
+        <div class="thumb">
+          <div class="ph" role="img" aria-label="Event image placeholder">Add image</div>
+        </div>
+        <div class="card-body">
+          <h3>event name</h3>
+          <p>description.</p>
+          <span class="meta">date, role</span>
+        </div>
+      </a>
+      <a class="card" href="#">
+        <div class="thumb">
+          <div class="ph" role="img" aria-label="Event image placeholder">Add image</div>
+        </div>
+        <div class="card-body">
+          <h3>event name</h3>
+          <p>description.</p>
+          <span class="meta">date, role</span>
+        </div>
+      </a>
+    </div>
+  </section>
+  <section class="stage" id="contact" aria-labelledby="contact-title">
+    <h2 id="contact-title">Contact</h2>
+    <p>Want to talk about a data project, internship or collaboration? Get in touch.</p>
+    <ul class="contact-list" style="margin-top: 1.5rem">
+      <li><span class="label">Email</span><a href="mailto:you@example.com">adamharith.ah@graduate.utm.my</a></li>
+      <li><span class="label">LinkedIn</span><a href="#">linkedin.com/in/adamharith</a></li>
+      <li><span class="label">GitHub</span><a href="#">github.com/adamharithah</a></li>
+    </ul>
+  </section>
+</main>
+<footer>
+  <p>© 2026 Adam Harith</p>
+</footer>
